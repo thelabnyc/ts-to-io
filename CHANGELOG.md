@@ -1,3 +1,18 @@
+## v0.6.0 (2026-12-15)
+
+### BREAKING CHANGE
+
+- ts-to-io now needs Node 26.
+
+### Feat
+
+- move to Node 26 (#39179)
+- **deps**: update dependency typescript to v6
+
+### Fix
+
+- **deps**: update dependency commander to v15
+
 ## v0.5.1 (2025-12-10)
 
 ### Fix

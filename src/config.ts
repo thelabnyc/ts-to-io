@@ -1,6 +1,6 @@
 import { Command } from "commander";
 
-const VERSION = "0.5.1";
+const VERSION = "0.6.0";
 
 /**
  * Creates and configures the Commander.js program for the ts-to-io CLI.
