@@ -30,7 +30,7 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@thelabnyc/standards": "^0.6.0",
+    "@thelabnyc/standards": "^0.7.0",
     "@tsconfig/node26": "^26.0.0",
     "@types/node": "^26.0.0",
     "@typescript-eslint/parser": "^8.37.0",
